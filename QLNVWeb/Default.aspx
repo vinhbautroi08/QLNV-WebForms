@@ -3,7 +3,7 @@
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="MainContent" runat="server">
-    <h1>Trang web cua toi la diep</h1>
+    <h1>Dthu Vinh ĐNCNTT Khoa hoc may tinh</h1>
     <p>Đây là website ASP.NET Web Forms đơn giản dùng để thực hành Git, GitHub và GitLab.</p>
     <ul>
         <li>Trang chủ: giới thiệu dự án.</li>
